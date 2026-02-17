@@ -1,6 +1,7 @@
 (˶˃ ᵕ ˂˶)
 
 **t** is a local CLI for todo lists
+
 data stored in `~/.todo-cli/todos.json`
 
 ## install
@@ -26,12 +27,12 @@ then: `t n "call mom"`, `t ls`, etc
 |--------|-------------|
 | `n "text"` | add to now |
 | `l "text"` | add to later |
-| `ls [mode]` | list active (mode: now, n, later, l) |
+| `ls` | list todos |
 | `lsn` | list now |
 | `lsl` | list later |
-| `d [mode]` | done mode: pick to archive |
+| `d` | mark todos as done |
 | `a` | list archived |
-| `c` |dDelete all archived |
+| `c` | delete all archived |
 
 ## examples
 
